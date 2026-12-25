@@ -37,5 +37,17 @@ Curated list of the best **AI tools websites** — chatbots, image generators, v
 | Cursor | https://cursor.com | AI code editor |
 | Muse | https://github.com/features/copilot | AI pair programmer |
 | Replit | https://replit.com | Code in browser with AI |
+
+## Where to start
+
+New to this list? Pick by the job, not by the hype:
+
+- **Ask questions with sources:** start with Perplexity in AI Chatbots — it is listed as an AI search engine, so it suits fact-finding better than a plain chatbot.
+- **Free reasoning:** DeepSeek is the free strong reasoning model in the chatbot table, a good first stop before paying for a premium chatbot.
+- **Images with words in them:** choose Ideogram (best text in images) for posters and logos; choose Leonardo AI if you want free credits daily to practise with.
+- **Video on a budget:** CapCut is the free AI video editor in the video table, while Runway is the pro option when you outgrow it.
+- **Songs and voices:** Suno makes AI songs, ElevenLabs is listed for best AI voices — do not use a voice tool to make music or the other way round.
+- **Coding without installing anything:** Replit lets you code in the browser with AI; move to Cursor or Muse once you are working in a real project every day.
+
 ---
 *Keywords: AI tools, best AI websites, free AI tools, AI chatbot, AI image generator, AI video generator*
