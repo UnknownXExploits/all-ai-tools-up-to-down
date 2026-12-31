@@ -50,4 +50,23 @@ New to this list? Pick by the job, not by the hype:
 - **Coding without installing anything:** Replit lets you code in the browser with AI; move to Cursor or Muse once you are working in a real project every day.
 
 ---
+## Test a tool in 10 minutes before you commit
+
+Every tool on this list looks impressive in its demo. Before you build a workflow around one — or pay for it — give it a single real task from your own work and time it:
+
+1. **One real task (3 minutes).** A chatbot gets a question you already know the answer to; an image generator gets the exact poster text you need; a video tool gets your own clip, not a stock sample.
+2. **Output quality (3 minutes).** Would you publish this as-is, fix it in two minutes, or start over? 'Start over' twice in a row means the tool is not for you, whatever the reviews say.
+3. **Export options (2 minutes).** Download the result. Check for watermarks, resolution limits, and whether you get an editable file or only a flattened copy.
+4. **Free-tier limits (2 minutes).** Note how many generations you used and what the counter says is left. A tool that runs out before your second project is a trial, not a free tool.
+
+Keep a tiny scorecard so the next comparison takes seconds:
+
+| Tool | Task tried | Quality (1-5) | Export OK? | Free limit |
+|---|---|---|---|---|
+| Ideogram | Poster with title text | 4 | Yes, PNG | Daily credits |
+| CapCut | 30-second Short edit | 5 | Yes, no watermark | Generous |
+
+Two tools with honest scores beat twenty bookmarks you have never opened.
+
+---
 *Keywords: AI tools, best AI websites, free AI tools, AI chatbot, AI image generator, AI video generator*
